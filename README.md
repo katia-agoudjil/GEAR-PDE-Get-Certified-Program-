@@ -13,8 +13,8 @@ These skill badge courses must be completed to redeem the exam voucher through t
 | # | Lab | Level | Duration | Status |
 |---|---|---|---|---|
 | 1 | [Build a Data Warehouse with BigQuery](https://www.skills.google/course_templates/624) | Intermediate | 1h 15m | ✅ Complete |
-| 2 | [Derive Insights from BigQuery Data](https://www.skills.google/course_templates/623) | Introductory | 45m | 🔲 Not started |
-| 3 | [Streaming Analytics into BigQuery](https://www.skills.google/course_templates/752) | Introductory | 1h | 🔲 Not started |
+| 2 | [Derive Insights from BigQuery Data](https://www.skills.google/course_templates/623) | Introductory | 45m | ✅ Complete |
+| 3 | [Streaming Analytics into BigQuery](https://www.skills.google/course_templates/752) | Introductory | 1h | ✅ Complete|
 | 4 | [Deploy Multi-Agent Architectures](https://www.skills.google/course_templates/1445) | Advanced | 2h 15m | 🔲 Not started |
 | 5 | [Prepare Data for ML APIs on Google Cloud](https://www.skills.google/course_templates/631) | Introductory | 45m | 🔲 Not started |
 | 6 | [Build a Data Mesh with Knowledge Catalog](https://www.skills.google/course_templates/681) | Introductory | 1h | 🔲 Not started |
